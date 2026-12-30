@@ -1,7 +1,7 @@
 ## Hello I'm puffied
 ## Im developing projects for fun and to learn specific processes, programming languages, procedures and more.
 
-## Mainly programming in python with different libraries
+## Mainly programming in python with different libraries.
 
 
 
